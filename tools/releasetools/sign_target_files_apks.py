@@ -785,7 +785,7 @@ def ProcessTargetFileEntries(input_tf_zip: zipfile.ZipFile, output_tf_dir: str, 
                        platform_api_level, codename_to_api_level_map,
                        compressed_extension, maxsize):
     filename = info.filename
-    if filename.startswith("IMAGES/"):
+    if filename.startswith("IMAGES/") and not filename.endswith("vendor.img"):
       return
 
     # Skip OTA-specific images (e.g. split super images), which will be
