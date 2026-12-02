@@ -74,7 +74,6 @@ PRODUCT_PACKAGES += \
     SharedStorageBackup \
     SimAppDialog \
     TeleService \
-    Traceur \
     UserDictionaryProvider \
     VpnDialogs \
     vr \
@@ -139,5 +138,9 @@ else
 endif
 
 PRODUCT_PACKAGES += framework-audio_effects.xml
+
+# Traceur for debug only
+PRODUCT_PACKAGES_ENG += \
+    Traceur
 
 # LINT.ThenChange(/target/product/generic/Android.bp)
