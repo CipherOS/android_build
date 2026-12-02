@@ -28,7 +28,6 @@ PRODUCT_PACKAGES += \
     Contacts \
     DeskClock \
     Gallery2 \
-    LatinIME \
     Music \
     preinstalled-packages-platform-handheld-product.xml \
     SettingsIntelligence \
@@ -36,3 +35,8 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES_DEBUG += \
     frameworks-base-overlays-debug
+
+ifeq ($(CIPHER_BUILD),)
+PRODUCT_PACKAGES += \
+    LatinIME
+endif
