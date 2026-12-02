@@ -497,7 +497,7 @@ endif
 FIND_LEAVES_EXCLUDES := $(addprefix --prune=, $(SCAN_EXCLUDE_DIRS) .repo .git)
 
 ifneq ($(CIPHER_BUILD),)
-include vendor/cipher/config/BoardConfigLineage.mk
+include vendor/cipher/config/BoardConfigCipher.mk
 endif
 
 -include vendor/extra/BoardConfigExtra.mk
